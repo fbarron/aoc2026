@@ -1,0 +1,6 @@
+# Don't commit puzzle inputs (the AoC creator asks people not to share them) or your session cookie
+input.txt
+.session
+__pycache__/
+.idea/
+.venv/
